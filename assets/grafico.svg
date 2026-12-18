@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 264" width="760" height="264">
+<rect width="760" height="264" rx="18" fill="#0b1420"/>
+<text x="28" y="38" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8f6ff">Photosynthesis Lab</text>
+<text x="28" y="84" font-family="sans-serif" font-size="14" fill="#a9c3d9">light</text>
+<rect x="210" y="64" width="345.7" height="24" rx="12" fill="#22d3ee"/>
+<text x="567.7" y="82" font-family="sans-serif" font-size="14" fill="#e8f6ff">80</text>
+<text x="28" y="128" font-family="sans-serif" font-size="14" fill="#a9c3d9">co2</text>
+<rect x="210" y="108" width="318.4" height="24" rx="12" fill="#22d3ee"/>
+<text x="540.4" y="126" font-family="sans-serif" font-size="14" fill="#e8f6ff">73.68</text>
+<text x="28" y="172" font-family="sans-serif" font-size="14" fill="#a9c3d9">temperature</text>
+<rect x="210" y="152" width="430.0" height="24" rx="12" fill="#22d3ee"/>
+<text x="652.0" y="170" font-family="sans-serif" font-size="14" fill="#e8f6ff">99.5</text>
+<text x="28" y="216" font-family="sans-serif" font-size="14" fill="#a9c3d9">water</text>
+<rect x="210" y="196" width="381.3" height="24" rx="12" fill="#22d3ee"/>
+<text x="603.3" y="214" font-family="sans-serif" font-size="14" fill="#e8f6ff">88.24</text>
+</svg>
